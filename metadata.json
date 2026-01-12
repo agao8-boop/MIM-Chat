@@ -1,0 +1,7 @@
+{
+  "name": "Maintenance Intelligence Module",
+  "description": "An AI-powered diagnostic tool for property maintenance, helping landlords and homeowners identify appliance issues, estimate costs, and find solutions with Google Search grounding.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
